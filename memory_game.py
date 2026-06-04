@@ -198,8 +198,6 @@ def answer_conditions(user_answer, answer, time1, total, length_of_string):
         total = handle_correct(time1, datetime.now(), total)
         length_of_string += 1
         enter = input("Press Enter to advance to the next round... ")
-
-
     else:
         print()
         handle_wrong(answer, total)
